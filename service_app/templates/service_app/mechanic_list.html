@@ -1,0 +1,9 @@
+<h1>Mechanics</h1>
+<a href="{% url 'add_mechanic' %}">Add Mechanic</a>
+<ul>
+  {% for mechanic in mechanics %}
+    <li>{{ mechanic.full_name }} - {{ mechanic.experience }} years - {{ mechanic.phone }}</li>
+  {% empty %}
+    <li>No mechanics yet.</li>
+  {% endfor %}
+</ul>
